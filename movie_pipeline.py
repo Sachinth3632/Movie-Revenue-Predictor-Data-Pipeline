@@ -43,7 +43,7 @@ plt.grid(True)
 plt.show()
 
 print("\n--- Step 5: Run a Bash Command (Linux + Bash Skill) ---")
-result = subprocess.run(["echo", "Pipeline executed successfully!"], capture_output=True, text=True)
+result = subprocess.run("echo Pipeline executed successfully!", shell=True, capture_output=True, text=True)
 print("Bash output:", result.stdout)
 
 print("\n--- Step 6: Dockerfile (printed only) ---")
